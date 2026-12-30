@@ -1,0 +1,21 @@
+{
+  "name": "accessibility-analysis",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "collect": "node src/detect.ts",
+    "test": "node --test test/*.test.ts && python3 -B -m unittest discover -s test"
+  },
+  "dependencies": {
+    "@vue/compiler-dom": "3.5.34",
+    "@vue/shared": "3.5.34",
+    "csv-parse": "6.1.0",
+    "parse5": "8.1.1",
+    "postcss": "8.5.16",
+    "postcss-scss": "4.0.9",
+    "typescript": "5.9.3"
+  }
+}

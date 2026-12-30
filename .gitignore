@@ -1,0 +1,21 @@
+# Keep local dependencies, caches and study data out of Git.
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Study inputs and reports stay on the local machine.
+*.jsonl
+*.csv
+*.zip
+*.pdf
+*.docx
+targets.json
+review.json
+seed.txt
+/collection/
+/screening/
+/datasource/
+/results/
+/cache/
